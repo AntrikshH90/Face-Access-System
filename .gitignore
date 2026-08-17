@@ -1,14 +1,28 @@
-# Python
+# Python bytecode & cache
 __pycache__/
 *.pyc
+*.pyo
 
-# Dataset and trained model
+# Dataset and trained models (keep repo clean and light)
 authorized_faces/
 trainer.yml
-names.json
+face_model.yml
+final_face_reco_model/face_model.yml
+final_face_reco_model/authorized_faces/
 
-# Environment
+# Generated logs & snapshots
+snapshots/
+final_face_reco_model/snapshots/
+*.jpg
+*.jpeg
+*.png
+
+# Virtual environments
 .venv/
 venv/
 env/
 .env
+
+# OS files
+.DS_Store
+Thumbs.db
