@@ -9,6 +9,8 @@ trainer.yml
 face_model.yml
 final_face_reco_model/face_model.yml
 final_face_reco_model/authorized_faces/
+final_face_reco_model/names.json
+names.json
 
 # Generated logs & snapshots
 snapshots/
@@ -16,6 +18,24 @@ final_face_reco_model/snapshots/
 *.jpg
 *.jpeg
 *.png
+*.xlsx
+Attendance.csv
+access_logs.json
+access_logs.xlsx
+final_face_reco_model/access_history.csv
+final_face_reco_model/access_history.json
+
+# Legacy / Prototype files
+1_capture_faces.py
+2_train_model.py
+app.py
+attendance_system.py
+camera_stream.py
+face_engine.py
+logger.py
+main.py
+static/
+templates/
 
 # Virtual environments
 .venv/
